@@ -32,7 +32,7 @@ OIDC-Adapter des Frameworks dienen; Anmeldung, MFA und Single Sign-on sind Aufga
 **nicht** Gegenstand dieses Lastenhefts.
 
 Bezugsgrundlage: <https://github.com/ida-open/open-iam> (SPEC-137, SPEC-138, SPEC-139, SPEC-140,
-SPEC-141, SPEC-150, SPEC-156, ADR-0018; LH-FA-46 Bestandsaufnahme der Zielsysteme und verwaiste
+SPEC-141, SPEC-150, SPEC-156; LH-FA-46 Bestandsaufnahme der Zielsysteme und verwaiste
 Konten).
 
 **Geltungsbereich im Ziel:**
